@@ -1,0 +1,9 @@
+name = "SzpiroABC"
+defaultTargets = ["SzpiroABC"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+
+[[lean_lib]]
+name = "SzpiroABC"
